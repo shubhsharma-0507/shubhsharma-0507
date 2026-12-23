@@ -7,6 +7,7 @@
 
 *Building scalable web applications, developer tooling, and applied AI workflows — backed by 360+ LeetCode problems and hands-on teaching experience.*
 
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubhsharma-0507)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubh-sharma-b1bb09329/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubhsharma0507@gmail.com)
 [![NeuralForge](https://img.shields.io/badge/Live%20Demo-NeuralForge-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://neuralforge-omega.vercel.app/)
@@ -85,18 +86,18 @@
 
 <div align="center">
 
-<!-- Trophies (6 per row, screenshot jaisa layout) -->
-[![trophy](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+<!-- Trophies -->
+[![trophy](https://github-profile-trophy.vercel.app/?username=shubhsharma-0507&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 <br/>
 
-<!-- Contribution Area Graph Card (gruvbox dark orange style) -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=gruvbox" alt="GitHub Profile Summary" width="100%" />
+<!-- Contribution Area Graph Card -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shubhsharma-0507&theme=gruvbox" alt="GitHub Profile Summary" width="100%" />
 
 <br/>
 
 <!-- GitHub Stats & Top Languages -->
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=gruvbox&hide_border=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=gruvbox&hide_border=true" alt="Top Languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=shubhsharma-0507&show_icons=true&theme=gruvbox&hide_border=true" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhsharma-0507&layout=compact&theme=gruvbox&hide_border=true" alt="Top Languages" height="165" />
 
 </div>
