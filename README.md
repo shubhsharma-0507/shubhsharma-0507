@@ -3,9 +3,9 @@
 
 # Hi, I'm Shubh Sharma 👋
 
-**Full-Stack Engineer (MERN & Next.js) • AI Systems Builder • B.Tech CSE @ MIT Ujjain (2028)**
+**Full-Stack Developer (MERN & Next.js) • AI Systems Builder • B.Tech CSE @ MIT Ujjain (2028)**
 
-*Building production-minded web apps, developer tooling, and applied AI workflows — backed by 360+ LeetCode problems and hands-on teaching experience.*
+*Building scalable web applications, developer tooling, and applied AI workflows — backed by 360+ LeetCode problems and hands-on teaching experience.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubh-sharma-b1bb09329/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubhsharma0507@gmail.com)
@@ -17,11 +17,11 @@
 
 ## 🧠 About Me
 
-- 🎓 **B.Tech CSE (Expected 2028)** at **MIT Ujjain** (RGPV), based in **Ujjain, Madhya Pradesh**.
-- 💼 **Intern @ Recoz** — working on **DARPANA**, a cosmetics commerce platform with ingredient-aware matching and seller workflows.
-- 🧑‍🏫 **Technical Training & DSA Mentor** — taught Java, OOP, and Data Structures & Algorithms, helping students build problem-solving habits.
-- 🏆 **Hackathon & Competitive Track Record** — IIT Indore Conclave Top 9 finalist (1st in pre-final round), **360+ LeetCode** problems solved, **5★ C++** & **4★ C** on HackerRank.
-- 🎯 **Current Focus** — TypeScript-first monorepos, AI-assisted engineering tools, system design fundamentals, and GATE CS / competitive programming prep.
+- 🎓 **B.Tech CSE (Expected 2028)** at **MIT Institute of Technology, Ujjain** (RGPV).
+- 💼 **Intern @ Recoz** — building **DARPANA**, a cosmetics e-commerce platform with ingredient-aware matching and seller workflows.
+- 🧑‍🏫 **Programming & DSA Mentor** — taught Java, OOP, and Data Structures & Algorithms, helping students strengthen problem-solving.
+- 🏆 **Hackathon & CP Track Record** — IIT Indore Conclave Top 9 finalist (1st in pre-final round), **360+ LeetCode** solved, **5★ C++** & **4★ C** on HackerRank.
+- 🎯 **Current Focus** — TypeScript-first full-stack apps, AI-assisted developer tools, system design fundamentals, and competitive programming.
 
 ---
 
@@ -64,29 +64,39 @@
 
 | Project | What It Does | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **NeuralForge** | AI code analysis workspace with streaming debugging chat, generation support, and architecture views. | Next.js, React, TypeScript, MongoDB, OpenRouter, Cloudinary | [Live](https://neuralforge-omega.vercel.app/) |
-| **DARPANA** | Cosmetics commerce platform featuring ingredient-based Skin Match, Shade Finder, Allergen Guard, and seller onboarding. | Next.js, Auth, Commerce Workflows | *Add Repo / Demo Link* |
-| **SnapID AI** | Automated passport photo pipeline with background removal, cropping, print sheets, auth, and per-user rate limiting. | Next.js, NextAuth, MongoDB Atlas, Cloudinary, Remove.bg | *Add Repo / Demo Link* |
-| **SAKSHAM** | Emergency hospital discovery app prioritizing facility readiness beyond raw distance, with admin availability planning. | Next.js, TypeScript, MongoDB, Tailwind, Nominatim, Overpass | *Add Repo / Demo Link* |
-| **ElectraPath** | Team minor project exploring intelligent EV mobility and charging workflows. | Full-Stack / Mobility Concept | *Add Repo / Demo Link* |
+| **NeuralForge** | AI code analysis workspace with streaming debugging chat, code generation, and architecture visualization. | Next.js, React, TypeScript, MongoDB, OpenRouter, Cloudinary | [Live Demo](https://neuralforge-omega.vercel.app/) |
+| **DARPANA** | Cosmetics e-commerce platform with rule-based Skin Match, Shade Finder, Allergen Guard, and seller registration. | Next.js, Auth, Commerce Workflows | *Add Repo / Live Link* |
+| **SnapID AI** | Automated passport photo pipeline with background removal, cropping, print-sheet layouts, and per-user rate limiting. | Next.js, NextAuth, MongoDB Atlas, Cloudinary, Remove.bg | *Add Repo / Live Link* |
+| **SAKSHAM** | Emergency hospital discovery app prioritizing facility readiness beyond distance, with admin availability planning. | Next.js, TypeScript, MongoDB, Tailwind CSS, Nominatim, Overpass | *Add Repo / Live Link* |
+| **ElectraPath** | College minor project exploring intelligent EV mobility and charging station workflows. | Full-Stack / Mobility Concept | *Add Repo / Live Link* |
 
 ---
 
-## 🏅 Highlights & Certifications
+## 🏅 Achievements & Certifications
 
-- **IIT Indore Conclave:** Top 9 finalist (1st place in pre-final hackathon round)
-- **DSA & Contests:** 360+ LeetCode, 100+ HackerRank, 80+ CodeChef, 100+ Java practice problems; Unstop contests
-- **HackerRank Badges:** 5★ C++, 4★ C, 2★ Problem Solving
-- **Credentials:** Oracle Agentic AI, LeetCode 100+ Days, HackerRank certificates
+- **IIT Indore Conclave:** Top 9 finalist (1st position in pre-final hackathon round)
+- **DSA & Contests:** 360+ LeetCode, 100+ HackerRank, 80+ CodeChef, 100+ Java practice problems; Unstop contest participation
+- **HackerRank:** 5★ C++ • 4★ C • 2★ Problem Solving
+- **Certifications:** Oracle Agentic AI, LeetCode 100+ Days, HackerRank coding certificates
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<!-- Replace <YOUR_GITHUB_USERNAME> with your actual handle -->
-<img src="https://github-readme-stats.vercel.app/api?username=<YOUR_GITHUB_USERNAME>&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_GITHUB_USERNAME>&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<!-- Trophies (6 per row, screenshot jaisa layout) -->
+[![trophy](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+
+<br/>
+
+<!-- Contribution Area Graph Card (gruvbox dark orange style) -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=gruvbox" alt="GitHub Profile Summary" width="100%" />
+
+<br/>
+
+<!-- GitHub Stats & Top Languages -->
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=gruvbox&hide_border=true" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=gruvbox&hide_border=true" alt="Top Languages" height="165" />
 
 </div>
